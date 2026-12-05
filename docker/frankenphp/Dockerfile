@@ -1,7 +1,7 @@
 # Development image of mailserver-admin. The repository is bind-mounted at /app,
 # so nothing of it is copied in here; production images are built in
 # docker-mailserver.
-FROM composer:2@sha256:50ea4d33fdcde1adb0f045547295faa1548b33872e5f789dae5b02ce2fb5de93 AS composer
+FROM composer:2@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 AS composer
 
 FROM dunglas/frankenphp:1-php8.5-alpine@sha256:8a71903362459768627d4b2af9cfb9bb0dfe4fe822cc486e265930f00c111ca6 AS dev
 
