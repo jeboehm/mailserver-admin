@@ -3,7 +3,7 @@
 # docker-mailserver.
 FROM composer:2@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 AS composer
 
-FROM dunglas/frankenphp:1-php8.5-alpine@sha256:8a71903362459768627d4b2af9cfb9bb0dfe4fe822cc486e265930f00c111ca6 AS dev
+FROM dunglas/frankenphp:1-php8.5-alpine@sha256:c249f279255f4d49742e4cce05e0b6e47e09e4df6ff4beaf593d0e7d28c7a61c AS dev
 
 ARG UID=1000
 ARG GID=1000
