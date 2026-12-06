@@ -105,7 +105,7 @@ jobs:
           - 5432:5432
         options: --health-cmd="pg_isready -U symfony" --health-interval=10s --health-timeout=5s --health-retries=3
       redis:
-        image: redis@sha256:1f88291b4c57bdf249f02eb085a8669889b2d2954e91d4de5118a5da6b78dd53
+        image: redis@sha256:0bcd6f821eb9c2f05eb90b2442f3dde12785a76d006f57b1c524a2ced486ff96
         ports:
           - 6379:6379
         options: --health-cmd="redis-cli ping" --health-interval=10s --health-timeout=5s --health-retries=3
