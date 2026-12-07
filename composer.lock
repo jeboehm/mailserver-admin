@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "04f6845564ac6dd44845e8c3a0d1f5f7",
+    "content-hash": "a5f198c727d9b10d40870a28a603cc5f",
     "packages": [
         {
             "name": "carbonphp/carbon-doctrine-types",
@@ -234,16 +234,16 @@
         },
         {
             "name": "directorytree/imapengine",
-            "version": "v1.27.0",
+            "version": "v1.27.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/DirectoryTree/ImapEngine.git",
-                "reference": "58f7a459c6098ec2d809c4bd828e06b648098ffb"
+                "reference": "87c12ab5e1df418bcbb92c4a3e7cd3afae46693c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/DirectoryTree/ImapEngine/zipball/58f7a459c6098ec2d809c4bd828e06b648098ffb",
-                "reference": "58f7a459c6098ec2d809c4bd828e06b648098ffb",
+                "url": "https://api.github.com/repos/DirectoryTree/ImapEngine/zipball/87c12ab5e1df418bcbb92c4a3e7cd3afae46693c",
+                "reference": "87c12ab5e1df418bcbb92c4a3e7cd3afae46693c",
                 "shasum": ""
             },
             "require": {
@@ -284,7 +284,7 @@
             ],
             "support": {
                 "issues": "https://github.com/DirectoryTree/ImapEngine/issues",
-                "source": "https://github.com/DirectoryTree/ImapEngine/tree/v1.27.0"
+                "source": "https://github.com/DirectoryTree/ImapEngine/tree/v1.27.1"
             },
             "funding": [
                 {
@@ -292,8 +292,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-25T17:09:52+00:00",
-            "published-time": "2026-11-25T17:10:56+00:00"
+            "time": "2026-12-04T15:18:41+00:00",
+            "published-time": "2026-12-04T15:19:20+00:00"
         },
         {
             "name": "doctrine/collections",
