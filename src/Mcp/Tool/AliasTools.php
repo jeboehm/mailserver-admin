@@ -56,9 +56,9 @@ final readonly class AliasTools
     {
         $queryBuilder = $this->aliases->createQueryBuilder('alias')
             ->join('alias.domain', 'aliasDomain')
-            ->orderBy('aliasDomain.name', 'ASC')
-            ->addOrderBy('alias.name', 'ASC')
-            ->addOrderBy('alias.destination', 'ASC');
+            ->orderBy('aliasDomain.name', \SortDirection::Ascending)
+            ->addOrderBy('alias.name', \SortDirection::Ascending)
+            ->addOrderBy('alias.destination', \SortDirection::Ascending);
         $this->domainScopePolicy->restrictToVisibleDomains($queryBuilder, $this->currentActor->get());
 
         return ToolPage::of($queryBuilder, $limit, $offset, $this->present(...));

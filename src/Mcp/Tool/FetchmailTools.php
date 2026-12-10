@@ -51,8 +51,8 @@ final readonly class FetchmailTools
     public function list(int $limit = ToolPage::DEFAULT_LIMIT, int $offset = 0): array
     {
         $queryBuilder = $this->accounts->createQueryBuilder('account')
-            ->orderBy('account.host', 'ASC')
-            ->addOrderBy('account.username', 'ASC');
+            ->orderBy('account.host', \SortDirection::Ascending)
+            ->addOrderBy('account.username', \SortDirection::Ascending);
         $this->policy->restrictToVisibleAccounts($queryBuilder, $this->currentActor->get());
 
         return ToolPage::of($queryBuilder, $limit, $offset, $this->present(...));
