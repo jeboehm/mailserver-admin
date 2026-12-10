@@ -60,8 +60,8 @@ final readonly class UserTools
     {
         $queryBuilder = $this->users->createQueryBuilder('user')
             ->join('user.domain', 'userDomain')
-            ->orderBy('userDomain.name', 'ASC')
-            ->addOrderBy('user.name', 'ASC');
+            ->orderBy('userDomain.name', \SortDirection::Ascending)
+            ->addOrderBy('user.name', \SortDirection::Ascending);
         $this->domainScopePolicy->restrictToVisibleDomains($queryBuilder, $this->currentActor->get());
 
         return ToolPage::of($queryBuilder, $limit, $offset, $this->present(...));

@@ -51,7 +51,7 @@ final readonly class DomainTools
     public function list(int $limit = ToolPage::DEFAULT_LIMIT, int $offset = 0): array
     {
         return ToolPage::of(
-            $this->domains->createQueryBuilder('domain')->orderBy('domain.name', 'ASC'),
+            $this->domains->createQueryBuilder('domain')->orderBy('domain.name', \SortDirection::Ascending),
             $limit,
             $offset,
             $this->present(...),
