@@ -87,7 +87,7 @@ jobs:
     # APP_ENV=test appends `_test` to the database name, see config/packages/doctrine.yaml.
     services:
       mysql:
-        image: mysql:lts@sha256:c9a3824e69ce61f18b2573ec26639904bd83e772e922439523729983d0d12330
+        image: mysql:lts@sha256:b0007ee20ed1ad58819dda860ec0c5959bb649f2bcfaf5f772ba568a7b950afb
         env:
           MYSQL_ALLOW_EMPTY_PASSWORD: false
           MYSQL_ROOT_PASSWORD: symfony
