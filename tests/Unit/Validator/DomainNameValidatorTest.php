@@ -17,7 +17,7 @@ use PHPUnit\Framework\MockObject\MockObject;
 use PHPUnit\Framework\TestCase;
 use Symfony\Component\Validator\Context\ExecutionContextInterface;
 use Symfony\Component\Validator\Exception\UnexpectedTypeException;
-use Symfony\Component\Validator\Violation\ConstraintViolationBuilderInterface;
+use Symfony\Component\Validator\Violation\ConstraintViolationBuilder;
 
 class DomainNameValidatorTest extends TestCase
 {
@@ -43,7 +43,7 @@ class DomainNameValidatorTest extends TestCase
                 ->expects($this->never())
                 ->method('buildViolation');
         } else {
-            $violationBuilder = $this->createMock(ConstraintViolationBuilderInterface::class);
+            $violationBuilder = $this->createMock(ConstraintViolationBuilder::class);
             $this->context
                 ->expects($this->once())
                 ->method('buildViolation')
