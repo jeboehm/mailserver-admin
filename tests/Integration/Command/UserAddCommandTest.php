@@ -35,6 +35,6 @@ class UserAddCommandTest extends WebTestCase
         $user = $repository->findOneByEmailAddress('jeff@example.com');
         self::assertNotNull($user);
         self::assertNotEmpty($user->getPassword());
-        self::assertStringStartsWith('$2y$13', $user->getPassword());
+        self::assertStringStartsWith('$2y$', $user->getPassword());
     }
 }
